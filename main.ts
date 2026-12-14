@@ -17,7 +17,7 @@ const entry =
   "After 400 snoozes at 7 A.M., I'm not your alarm anymore — I'm your accomplice.";
 
 const line = entry.trim();
-if (!line || line.includes("\n") || line.length > 200) {
+if (!line || line !== entry || line.includes("\n") || line.length > 200) {
   throw new Error(`Invalid entry: ${line.length} chars, must be one line of 1-200`);
 }
 
